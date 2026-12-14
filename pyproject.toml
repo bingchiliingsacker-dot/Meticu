@@ -4,7 +4,7 @@ build-backend = 'hatchling.build'
 
 [project]
 name = 'meticu'
-version = '1.0.0'
+version = '1.0.1'
 description = 'Meticu is a file-management library with capabilities from managing database files, to CSV files, to JSON. It also comes with a parser, a DSL (Domain-Specific Language), and even an IDS similar to SciMatic and Conit.'
 requires-python = '>=3.10'
 dependencies = [
