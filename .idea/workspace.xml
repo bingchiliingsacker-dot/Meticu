@@ -4,20 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="4623d451-9839-4a98-82e0-359da43b5813" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/Project-Meticu.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/_logger/log.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/meticu/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/meticu/cache.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/meticu/csv.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/meticu/databasing.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/meticu/parser.py" afterDir="false" />
-    </list>
+    <list default="true" id="4623d451-9839-4a98-82e0-359da43b5813" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
