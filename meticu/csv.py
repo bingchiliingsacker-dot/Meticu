@@ -2,6 +2,7 @@ from pathlib import Path
 from typing import Any, TypeAlias
 from shutil import copy
 import sys
+from ._logger import log
 
 Matrix: TypeAlias = list[list[Any]]
 
