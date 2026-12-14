@@ -32,7 +32,7 @@ jobs:
 
       - name: Upload distributions
         uses: actions/upload-artifact@v4
-        with: |
+        with: 
           name: python-distributions
           path: dist/
 
@@ -43,12 +43,12 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: pypi
-      url: https://pypi.org/p/${{ toLower(github.event.repository.name) }}
+      url: https://pypi.org/p/meticu
 
     steps:
       - name: Download distributions
         uses: actions/download-artifact@v4
-        with: |
+        with: 
           name: python-distributions
           path: dist/
 
